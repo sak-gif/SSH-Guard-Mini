@@ -1,0 +1,13 @@
+# SSH-Guard-Mini
+[DEFAULT]
+# Change 10.186.170.1 to the address of your admin machine
+ignoreip = 127.0.0.1/8 ::1 10.186.170.1
+banaction = ufw
+
+[sshd]
+enabled  = true
+backend  = systemd
+mode     = aggressive
+maxretry = 3
+findtime = 10m
+bantime  = 10m

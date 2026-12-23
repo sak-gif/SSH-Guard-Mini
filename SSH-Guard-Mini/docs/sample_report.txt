@@ -1,0 +1,16 @@
+=== SSH-Guard-Mini report ===
+Total failed login attempts: 13
+
+Attacking IPs:
+     11  '10.186.170.210'
+      2  '10.186.170.1'
+
+Targeted usernames:
+      3  'root'
+      2  'ubuntu'
+      2  'admin'
+      2  'test'
+      2  'oracle'
+      2  'guest'
+
+Currently banned IPs: 10.186.170.210
